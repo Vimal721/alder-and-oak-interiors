@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alder &amp; Oak Interiors | Residential &amp; Commercial Interior Design</title>
+  <meta name="description" content="Full-service interior design studio for homes, offices and retail spaces.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus+SC&family=Poppins:wght@400;500;600&display=swap"         rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#home" class="logo">Alder &amp; Oak</a>
+    <nav class="nav" id="nav" aria-label="Primary">
+      <ul class="nav__list">
+        <li><a href="#home" class="nav__link">Home</a></li>
+        <li><a href="#about" class="nav__link">About Us</a></li>
+        <li><a href="#services" class="nav__link">Services</a></li>
+        <li><a href="#portfolio" class="nav__link">Portfolio</a></li>
+        <li><a href="#process" class="nav__link">Process</a></li>
+        <li><a href="#testimonials" class="nav__link">Reviews</a></li>
+        <li><a href="#contact" class="nav__link nav__link--cta">Book a Consultation</a></li>
+      </ul>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </div>
+</header>
+
+<div class="nav-overlay" id="navOverlay"></div>
+
+<main>
+  <!-- HERO SLIDER (rendered from data in js/main.js) -->
+  <section class="hero" id="home" aria-roledescription="carousel" aria-label="Featured projects">
+    <div class="hero__slides" id="heroSlides"></div>
+    <div class="container hero__content">
+      <div class="hero__box">
+        <h1 class="hero__title" id="heroTitle"></h1>
+        <p class="hero__text" id="heroText"></p>
+        <div class="hero__actions">
+          <a href="#portfolio" class="btn btn--light">View our work</a>
+          <a href="#contact" class="btn btn--ghost">Talk to a designer</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero__controls">
+      <button class="hero__arrow" id="prevSlide" aria-label="Previous slide"><i class="fa-solid fa-arrow-left"></i></button>
+      <div class="hero__dots" id="heroDots"></div>
+      <button class="hero__arrow" id="nextSlide" aria-label="Next slide"><i class="fa-solid fa-arrow-right"></i></button>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container about">
+      <div class="about__media reveal">
+        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=70" alt="Designer styling a living room" loading="lazy">
+      </div>
+      <div class="about__body reveal">
+        <h2 class="section__title reveal">Rooms that feel like you, designed to work every day</h2>
+        <p>Alder &amp; Oak is a design studio for homes, offices and retail spaces. We start with how you live or work, then shape layout, light, materials and furniture around it.</p>
+        <p>Our team handles concept, sourcing and site supervision, so you deal with one studio from first sketch to final styling.</p>
+        <dl class="stats" id="stats"></dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section section--dark" id="services">
+    <div class="container">
+      <h2 class="section__title reveal">What we design</h2>
+      <p class="section__lead">Pick a single service or hand us the whole project.</p>
+      <div class="grid grid--services" id="servicesGrid"></div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="section section--tint" id="why">
+    <div class="container">
+      <h2 class="section__title reveal">Why homeowners and businesses choose us</h2>
+      <div class="grid grid--why" id="whyGrid"></div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section class="section" id="portfolio">
+    <div class="container">
+      <h2 class="section__title reveal">Selected projects</h2>
+      <p class="section__lead">Swipe or use the arrows to browse recent work.</p>
+      <div class="slider" id="featured">
+        <div class="slider__track" id="featuredTrack"></div>
+        <button class="slider__btn slider__prev" aria-label="Previous project"><i class="fa-solid fa-arrow-left"></i></button>
+        <button class="slider__btn slider__next" aria-label="Next project"><i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+      <h3 class="subhead reveal">Browse by room</h3>
+      <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+      <div class="grid grid--projects" id="projectsGrid"></div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section section--tint" id="process">
+    <div class="container">
+      <h2 class="section__title reveal">How a project runs</h2>
+      <ol class="steps" id="steps"></ol>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta">
+    <div class="container cta__inner">
+      <h2 class="reveal">Ready to see your space transformed?</h2>
+      <p>Book a free site visit and get a rough budget range in one conversation.</p>
+      <a href="#contact" class="btn btn--light">Book a free consultation</a>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <h2 class="section__title reveal">What clients say</h2>
+      <div class="slider slider--edge" id="reviews">
+        <div class="slider__track" id="reviewTrack"></div>
+        <button class="slider__btn slider__prev" aria-label="Previous review"><i class="fa-solid fa-arrow-left"></i></button>
+        <button class="slider__btn slider__next" aria-label="Next review"><i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section--tint" id="faq">
+    <div class="container faq-wrap">
+      <h2 class="section__title reveal">Questions we hear often</h2>
+      <div id="faqList"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section--dark" id="contact">
+    <div class="container contact">
+      <div>
+        <h2 class="section__title reveal">Tell us about your space</h2>
+        <p class="section__lead">Share a few details and we will reply within one working day to set up a free consultation.</p>
+        <ul class="contact__list">
+          <li><i class="fa-solid fa-location-dot"></i> 24 Design Avenue, Madurai, Tamil Nadu</li>
+          <li><i class="fa-solid fa-phone"></i> <a href="tel:+910000000000">+91 00000 00000</a></li>
+          <li><i class="fa-solid fa-envelope"></i> <a href="mailto:hello@alderandoak.example">hello@alderandoak.example</a></li>
+          <li><i class="fa-regular fa-clock"></i> Mon to Sat, 9:30 am to 6:30 pm</li>
+        </ul>
+      </div>
+      <form class="form" id="contactForm" novalidate>
+        <label>Name<input type="text" name="name" required autocomplete="name"></label>
+        <label>Email<input type="email" name="email" required autocomplete="email"></label>
+        <label>Project type
+          <select name="type">
+            <option>Home interiors</option><option>Office</option><option>Retail or restaurant</option><option>Renovation</option>
+          </select>
+        </label>
+        <label>Message<textarea name="message" rows="4" required></textarea></label>
+        <button type="submit" class="btn btn--light">Send enquiry</button>
+        <p class="form__status" id="formStatus" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <span>&copy; <span id="year"></span> Alder &amp; Oak Interiors</span>
+    <div class="socials">
+      <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest"></i></a>
+      <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+    </div>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
