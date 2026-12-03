@@ -237,6 +237,7 @@ a, button, select, summary, .project, .service, .why, .review, .steps li, .stats
   .grid--projects { grid-template-columns: repeat(2, 1fr); }
   .about, .contact, .faq-wrap { grid-template-columns: 1fr; }
   .about__media img { aspect-ratio: 16/11; }
+  .about__body p { max-width: none; }
 }
 
 @media (max-width: 900px) {
